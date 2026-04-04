@@ -798,16 +798,23 @@ def programs():
                     <a href="programs?list_all=1" style="text-align:right; float:right; color:black; font-weight:bold;">List all programs</a>
                     <br>
                     <br>
-                    <h2>Upload Program</h2>
-                    <form   id    = "uploadForm"
-                        enctype   =  "multipart/form-data"
-                        action    =  "upload-program"
-                        method    =  "post">
-                        <br>
-                        <<<<CSRF_INPUT_HERE>>>>
-                        <input type="file" name="file" id="file" class="inputfile" accept=".st">
-                        <input type="submit" value="Upload Program" name="submit">
-                    </form>
+                    <div id="upload-toast" style="
+                        background-color: #fff3cd;
+                        border: 1px solid #ffc107;
+                        border-left: 4px solid #ffc107;
+                        border-radius: 4px;
+                        padding: 16px 20px;
+                        margin: 20px 0;
+                        font-family: 'Roboto', sans-serif;
+                        box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                    ">
+                        <p style="margin: 0 0 10px 0; font-size: 15px;">
+                            To upload a program, please use the <a href="https://github.com/Autonomy-Logic/openplc-editor" target="_blank" style="color: #0066FC; text-decoration: underline;">OpenPLC Editor</a>
+                        </p>
+                        <p style="margin: 0; font-size: 14px; color: #856404;">
+                            <strong>SECURITY WARNING:</strong> OpenPLC Editor must be connected atleast once or it will leave the API uninitialized.
+                        </p>
+                    </div>
                 </div>
             </div>
         </div>
